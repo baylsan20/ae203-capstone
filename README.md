@@ -328,7 +328,8 @@ Totals for the 4-request sample: 11,588 prompt tokens, 522 completion tokens, US
 
 **FastAPI interactive docs (`/docs`)**
 
-![FastAPI docs](docs/screenshots/fastapi_docs.png)
+![FastAPI docs](FastAPI%20interactive%20docs.png)
+![FastAPI docs](FastAPI%20interactive%20docs1.png)
 
 **Chat response from `POST /chat`**
 
