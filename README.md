@@ -332,7 +332,8 @@ Totals for the 4-request sample: 11,588 prompt tokens, 522 completion tokens, US
 
 **Chat response from `POST /chat`**
 
-![Chat response](API Health Check & Chat Response.png)
+![Chat Response](./API%20Health%20Check%20%26%20Chat%20Response.png)
+
 **Langfuse traces (tokens, cost, latency per request)**
 
 ![Langfuse](./languse.png)
