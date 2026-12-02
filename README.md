@@ -336,8 +336,7 @@ Totals for the 4-request sample: 11,588 prompt tokens, 522 completion tokens, US
 
 **Langfuse traces (tokens, cost, latency per request)**
 
-![Langfuse]("C:\Users\مملكة\Desktop\images\languse.png")
-
+![Langfuse](./languse.png)
 **MCP tools**
 
 ![MCP tools](docs/screenshots/mcp_tools.png)
