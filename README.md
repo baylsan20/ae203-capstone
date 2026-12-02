@@ -1,5 +1,6 @@
 # AE203 Capstone
 # Darb Fares & Refunds Assistant 
+# Submitted by: Baylsan Hassan Almehdawi — academy: @SDAIAAcademy
 
 **Wasil** is an LLM assistant that handles metro and bus riders' refund requests in Arabic or English. **Eligibility and amount are computed by code** from the day's trip status and the policies in force, **P03** (delays) and **P04** (cancellations). When a journey qualifies, the code opens a ticket and **a staff member decides** (P25.2: Wasil does not approve refunds). The model handles the conversation, calls tools and writes the reply. The superseded policy **P31 is never cited**.
 
