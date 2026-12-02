@@ -336,7 +336,7 @@ Totals for the 4-request sample: 11,588 prompt tokens, 522 completion tokens, US
 
 **Langfuse traces (tokens, cost, latency per request)**
 
-![Langfuse traces](docs/screenshots/langfuse_traces.png)
+![Wasil ](tracing.png)
 
 **MCP tools**
 
