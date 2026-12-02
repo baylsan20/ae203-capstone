@@ -1,5 +1,5 @@
 # AE203 Capstone
-# Darb Fares & Refunds Assistant (Case A)
+# Darb Fares & Refunds Assistant 
 
 **Wasil** is an LLM assistant that handles metro and bus riders' refund requests in Arabic or English. **Eligibility and amount are computed by code** from the day's trip status and the policies in force, **P03** (delays) and **P04** (cancellations). When a journey qualifies, the code opens a ticket and **a staff member decides** (P25.2: Wasil does not approve refunds). The model handles the conversation, calls tools and writes the reply. The superseded policy **P31 is never cited**.
 
@@ -332,8 +332,7 @@ Totals for the 4-request sample: 11,588 prompt tokens, 522 completion tokens, US
 
 **Chat response from `POST /chat`**
 
-![Chat response](docs/screenshots/chat_response.png)
-
+![Chat response](API Health Check & Chat Response.png)
 **Langfuse traces (tokens, cost, latency per request)**
 
 ![Langfuse](./languse.png)
