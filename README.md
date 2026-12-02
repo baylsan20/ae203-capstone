@@ -341,7 +341,7 @@ Totals for the 4-request sample: 11,588 prompt tokens, 522 completion tokens, US
 
 **MCP tools**
 
-![MCP Tools](./MCP%20Tools.png)
+![MCP Tools](./mcp%20tools.png)
 
 ## 10. Known limits
 
